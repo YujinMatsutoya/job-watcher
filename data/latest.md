@@ -1,6 +1,4 @@
-# Job watcher report - 2026-12-07
-
-No new matching roles.
+# Job watcher report - 2026-12-08
 
 ## capgemini-uk
 
@@ -8,5 +6,9 @@ No new matches.
 
 ## ticketmaster
 
-No new matches.
+1 new:
+
+| Title | Location |
+| --- | --- |
+| [Client Support Specialist](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Vienna-Austria/Client-Support-Specialist_JR-94426-2) | Vienna, Austria |
 
