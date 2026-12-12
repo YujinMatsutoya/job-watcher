@@ -1,14 +1,14 @@
-# Job watcher report - 2026-12-11
+# Job watcher report - 2026-12-12
 
 ## capgemini-uk
-
-No new matches.
-
-## ticketmaster
 
 1 new:
 
 | Title | Location |
 | --- | --- |
-| [Client Marketing Coordinator](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Helsinki-Finland/Client-Marketing-Coordinator_JR-94824) | Helsinki, Finland |
+| [Operational Acceptance Test Engineer](https://careers.capgemini.com/job/London-Operational-Acceptance-Test-Engineer/1465486933/?feedId=388633&utm_source=CareerSite&tcsource=apply) | London |
+
+## ticketmaster
+
+No new matches.
 
