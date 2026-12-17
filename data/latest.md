@@ -1,6 +1,6 @@
-# Job watcher report - 2026-12-16
+# Job watcher report - 2026-12-17
 
-No new matching roles.
+**FAILED sites: ticketmaster** - results below are incomplete.
 
 ## capgemini-uk
 
@@ -8,5 +8,5 @@ No new matches.
 
 ## ticketmaster
 
-No new matches.
+FAILED: HTTP 429 from https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/TMExternalSite/jobs
 
