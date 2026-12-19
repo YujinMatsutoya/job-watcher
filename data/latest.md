@@ -1,4 +1,4 @@
-# Job watcher report - 2026-12-18
+# Job watcher report - 2026-12-19
 
 ## capgemini-uk
 
@@ -10,6 +10,6 @@ No new matches.
 
 | Title | Location |
 | --- | --- |
-| [Client Partnerships Insights Specialist](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Melbourne-Australia/Client-Partnerships-Insights-Specialist_JR-84660) | Melbourne, Australia |
-| [Client Partnership Specialist](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Melbourne-Australia/Client-Partnership-Specialist_JR-92258) | Melbourne, Australia |
+| [Senior Director, Business And Client Solutions, Latam (Maternity Cover)](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Sao-Paulo-SP-BR/Senior-Director--Business-And-Client-Solutions--Latam--Maternity-Cover-_JR-95110) | Sao Paulo, SP, BR |
+| [Client Support Specialist](https://livenation.wd503.myworkdayjobs.com/en-US/TMExternalSite/job/Manchester-Dale-Street-M1/Client-Support-Specialist_JR-94971) | 2 Locations |
 
