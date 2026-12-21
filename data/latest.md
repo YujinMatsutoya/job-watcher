@@ -1,10 +1,10 @@
-# Job watcher report - 2026-12-20
+# Job watcher report - 2026-12-21
 
 **FAILED sites: capgemini-uk** - results below are incomplete.
 
 ## capgemini-uk
 
-FAILED: HTTP 403 from https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=gb-en
+FAILED: The operation was aborted due to timeout
 
 ## ticketmaster
 
